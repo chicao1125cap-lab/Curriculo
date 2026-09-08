@@ -1,5 +1,7 @@
 # Currículo — Francisco Gonçalves
 
+https://chicao1125cap-lab.github.io/Curriculo/
+
 Currículo profissional desenvolvido em formato web, com o objetivo de apresentar minha trajetória, conhecimentos técnicos, projetos e informações profissionais.
 
 ##  Tecnologias
