@@ -1,36 +1,11 @@
-# Currículo — Francisco Gonçalves
+# Currículo de Francisco Gonçalves Machado
 
-https://chicao1125cap-lab.github.io/Curriculo/
+Versão web do meu currículo, em português e inglês, feita com HTML, CSS e JavaScript em um único arquivo.
 
-Currículo profissional desenvolvido em formato web, com o objetivo de apresentar minha trajetória, conhecimentos técnicos, projetos e informações profissionais.
+**[Abrir o currículo](https://chicao1125cap-lab.github.io/Curriculo/)**
 
-##  Tecnologias
+## Contato
 
-* HTML5
-* CSS3
-* Git
-* GitHub
-
-## 📌 Sobre o projeto
-
-Este projeto foi desenvolvido como uma versão web do meu currículo, buscando apresentar minhas informações profissionais de forma objetiva, organizada e responsiva.
-
-##  Acesse meu currículo
-
-**[Visualizar currículo](COLOQUE-AQUI-O-LINK-DO-GITHUB-PAGES)**
-
-##  Sobre mim
-
-Sou estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento de software e interesse em atuar profissionalmente na área de tecnologia.
-
-Atualmente, venho desenvolvendo conhecimentos principalmente em:
-
-* Java
-* Spring Boot
-* SQL
-* Git e GitHub
-
-## 🔗 Contatos
-
-* **LinkedIn:** [Francisco Gonçalves](COLOQUE-AQUI-SEU-LINKEDIN)
-* **GitHub:** [Francisco Gonçalves](COLOQUE-AQUI-SEU-LINK-DO-GITHUB)
+- [LinkedIn](https://www.linkedin.com/in/francisco-gon%C3%A7alves-machado/)
+- [GitHub](https://github.com/chicao1125cap-lab)
+- [Portfólio](https://chicao1125cap-lab.github.io/Portifolio/)
